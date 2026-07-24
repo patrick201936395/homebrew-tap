@@ -1,8 +1,8 @@
 class Hyperglyph < Formula
   desc "Trackpad gesture launcher: draw shapes and tap zones to run actions"
   homepage "https://github.com/patrick201936395/hyperglyph"
-  url "https://github.com/patrick201936395/hyperglyph/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "646ff173933bb1426c444513f9a5df58c9ae18cc213881b455262f5d0ad682f7"
+  url "https://github.com/patrick201936395/hyperglyph/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "8575b2a27b03667cbbb576ec233f89bea5843bedd58f444553c5f7403648667b"
   license "MIT"
   head "https://github.com/patrick201936395/hyperglyph.git", branch: "main"
 
